@@ -9,13 +9,29 @@ const session = (user) => ({ token: signToken(user), user });
 
 export const register = ah(async (req, res) => {
   const { name, email, phone, password } = req.body;
-  if (await User.exists({ email }))
+
+  if (await User.exists({ email })) {
     throw new ApiError(
       409,
       "An account with this email already exists. Try signing in.",
     );
-  const user = await User.create({ name, email, phone, password });
-  emails.welcome(user);
+  }
+
+  const user = await User.create({
+    name,
+    email,
+    phone,
+    password,
+  });
+
+  // Send customer welcome and admin new-customer notifications.
+  // Email failures should not prevent successful registration.
+  try {
+    await emails.welcome(user);
+  } catch (error) {
+    console.error("[Registration Email Error]", error);
+  }
+
   ok(res, session(user), 201);
 });
 
