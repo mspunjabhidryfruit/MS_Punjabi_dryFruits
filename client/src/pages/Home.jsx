@@ -58,7 +58,7 @@ const ORDER = [
   "Dates",
   "Pistachios",
   "Dried Berries",
-  "Dried Fruits",
+  "Dried fruit",
   "Roasted Nuts",
   "Seeds",
 ];
@@ -238,7 +238,7 @@ export default function Home() {
   return (
     <>
       <Seo
-        title="Premium Dry Fruits, Nuts & Seeds Online"
+        title="Premium Dry fruit, Nuts & Seeds Online"
         description="Buy fresh almonds, cashews, walnuts, dates, seeds and healthy snacks. FSSAI certified. Free delivery above Rs. 300."
         image="/img/logo.jpg"
       />
@@ -306,7 +306,7 @@ export default function Home() {
             </div>
           </div>
 
-          {/* Decorative dry fruits */}
+          {/* Decorative dry fruit */}
           <div className="combo-decoration" aria-hidden="true">
             <img src="/img/combo-decoration.png" alt="" />
           </div>
@@ -336,7 +336,7 @@ export default function Home() {
             </h2>
 
             <p>
-              By sourcing only the finest organic dry fruits and ensuring every
+              By sourcing only the finest organic dry fruit and ensuring every
               step of our process meets the highest standards, we guarantee
               purity and authenticity in every pack.
             </p>
@@ -352,7 +352,7 @@ export default function Home() {
             <div className="store-image">
               <img
                 src={img(storeBanner.image?.url, 1200)}
-                alt="MS Punjabi Dry Fruits store"
+                alt="MS Punjabi Dry fruit store"
                 loading="lazy"
                 width="1200"
                 height="700"

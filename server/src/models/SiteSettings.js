@@ -12,7 +12,7 @@ const offer = new mongoose.Schema({
 const schema = new mongoose.Schema(
   {
     key: { type: String, default: "main", unique: true },
-    storeName: { type: String, default: "MS Punjabi Dry Fruits" },
+    storeName: { type: String, default: "MS Punjabi Dry fruit" },
     logo: { type: String, default: "/img/logo.jpg" },
     email: { type: String, default: "" },
     phone: { type: String, default: "" },

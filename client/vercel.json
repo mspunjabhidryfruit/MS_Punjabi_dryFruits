@@ -2,7 +2,7 @@
   "rewrites": [
     {
       "source": "/sitemap.xml",
-      "destination": "https://ms-punjabi-dryfruits-backend.onrender.com/sitemap.xml"
+      "destination": "https://ms-punjabi-dryfruit-backend.onrender.com/sitemap.xml"
     },
     {
       "source": "/robots.txt",

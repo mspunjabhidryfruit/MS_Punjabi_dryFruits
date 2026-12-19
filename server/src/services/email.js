@@ -75,7 +75,7 @@ export async function sendEmail({ to, subject, html }) {
 // PROFESSIONAL EMAIL LAYOUT
 // --------------------------------------------------
 
-const layout = (title, body, badge = "MS PUNJABI DRY FRUITS") =>
+const layout = (title, body, badge = "MS PUNJABI DRY fruit") =>
   `<!DOCTYPE html>
 <html>
 <head>
@@ -99,11 +99,11 @@ style="max-width:600px;width:100%;background:#ffffff;border-radius:12px;overflow
 <td style="background:${brand.beige};padding:25px 30px;text-align:center;">
 
 <div style="font-family:Georgia,serif;font-size:27px;font-weight:bold;color:${brand.green};">
-MS Punjabi <span style="color:${brand.brown};">Dry Fruits</span>
+MS Punjabi <span style="color:${brand.brown};">Dry fruit</span>
 </div>
 
 <div style="font-size:11px;letter-spacing:2px;color:${brand.darkBrown};margin-top:7px;">
-PREMIUM DRY FRUITS, NUTS &amp; HEALTHY SNACKS
+PREMIUM DRY fruit, NUTS &amp; HEALTHY SNACKS
 </div>
 
 </td>
@@ -133,15 +133,15 @@ ${body}
 <td style="background:${brand.cream};padding:22px 30px;text-align:center;">
 
 <div style="font-family:Georgia,serif;font-size:17px;font-weight:bold;color:${brand.green};">
-MS Punjabi Dry Fruits
+MS Punjabi Dry fruit
 </div>
 
 <p style="font-size:12px;line-height:1.7;color:#6b5a4a;margin:8px 0;">
-Premium quality dry fruits, nuts and healthy snacks.
+Premium quality dry fruit, nuts and healthy snacks.
 </p>
 
 <p style="font-size:11px;color:#8a7a6a;margin:0;">
-This is an automated notification from MS Punjabi Dry Fruits.
+This is an automated notification from MS Punjabi Dry fruit.
 </p>
 
 </td>
@@ -287,12 +287,12 @@ export const emails = {
       // Customer welcome email
       sendEmail({
         to: user.email,
-        subject: "Welcome to MS Punjabi Dry Fruits!",
+        subject: "Welcome to MS Punjabi Dry fruit!",
         html: layout(
           `Welcome, ${safeName(user.name)}!`,
           `
           <p style="font-size:14px;line-height:1.8;">
-          Thank you for joining MS Punjabi Dry Fruits!
+          Thank you for joining MS Punjabi Dry fruit!
           Your account has been successfully created.
           </p>
 
@@ -330,7 +330,7 @@ export const emails = {
         `
         <p style="font-size:14px;line-height:1.8;">
         Great news! A new customer has successfully registered
-        on your MS Punjabi Dry Fruits website.
+        on your MS Punjabi Dry fruit website.
         </p>
 
         ${infoCard(`
@@ -377,7 +377,7 @@ export const emails = {
 
     return sendEmail({
       to: user.email,
-      subject: "Reset your MS Punjabi Dry Fruits password",
+      subject: "Reset your MS Punjabi Dry fruit password",
       html: layout(
         "Reset Your Password",
         `
@@ -722,11 +722,11 @@ export const emails = {
   newsletterWelcome: (email) =>
     sendEmail({
       to: email,
-      subject: "You Are Subscribed - MS Punjabi Dry Fruits",
+      subject: "You Are Subscribed - MS Punjabi Dry fruit",
       html: layout(
         "Thanks for Subscribing!",
         `
-        <p>You are now subscribed to MS Punjabi Dry Fruits updates.</p>
+        <p>You are now subscribed to MS Punjabi Dry fruit updates.</p>
 
         <p style="font-size:14px;line-height:1.8;">
         Stay updated with new arrivals, festive combos,
@@ -748,14 +748,14 @@ export const emails = {
       // Customer confirmation
       sendEmail({
         to: m.email,
-        subject: "We Received Your Message - MS Punjabi Dry Fruits",
+        subject: "We Received Your Message - MS Punjabi Dry fruit",
         html: layout(
           "We Received Your Message",
           `
           <p>Hi ${safeName(m.name)},</p>
 
           <p style="font-size:14px;line-height:1.8;">
-          Thank you for contacting MS Punjabi Dry Fruits.
+          Thank you for contacting MS Punjabi Dry fruit.
           Our team has received your message and will get back to you shortly.
           </p>
 

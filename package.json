@@ -1,5 +1,5 @@
 {
-  "name": "ms-punjabi-dry-fruits",
+  "name": "ms-punjabi-dry-fruit",
   "private": true,
   "scripts": {
     "install:all": "npm --prefix server install && npm --prefix client install",

@@ -72,7 +72,7 @@ export default function ResetPassword() {
         <div className="auth-card-header">
           <h1>Reset Password</h1>
 
-          <p>Enter a new password for your MS Punjabi Dry Fruits account.</p>
+          <p>Enter a new password for your MS Punjabi Dry fruit account.</p>
         </div>
 
         <form onSubmit={handleSubmit} className="auth-form">

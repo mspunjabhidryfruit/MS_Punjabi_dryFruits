@@ -70,7 +70,7 @@ export default function Login() {
     >
       <Seo
         title="Sign in"
-        description="Sign in to your MS Punjabi Dry Fruits account."
+        description="Sign in to your MS Punjabi Dry fruit account."
       />
 
       <div
@@ -101,7 +101,7 @@ export default function Login() {
           >
             <img
               src="/img/logo.jpg"
-              alt="MS Punjabi Dry Fruits"
+              alt="MS Punjabi Dry fruit"
               style={{
                 width: "100%",
                 height: "100%",
@@ -126,7 +126,7 @@ export default function Login() {
               marginTop: "0.25rem",
             }}
           >
-            Access your MS Punjabi Dry Fruits account
+            Access your MS Punjabi Dry fruit account
           </p>
         </div>
 

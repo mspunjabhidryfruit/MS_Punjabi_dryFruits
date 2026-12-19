@@ -44,7 +44,7 @@ app.use(
 );
 app.use("/api", routes);
 app.get("/", (_req, res) =>
-  res.json({ success: true, data: { name: "MS Punjabi Dry Fruits API" } }),
+  res.json({ success: true, data: { name: "MS Punjabi Dry fruit API" } }),
 );
 
 // Dynamic XML Sitemap

@@ -79,7 +79,7 @@ const QUALITY = [
   [
     Leaf,
     "NUTRIENT RICH",
-    "Our dry fruits are packed with essential vitamins and minerals to support your overall wellbeing.",
+    "Our dry fruit are packed with essential vitamins and minerals to support your overall wellbeing.",
   ],
   [
     Package,
@@ -171,7 +171,7 @@ export default function Products({ mode = "all" }) {
         title={title.replace(/[“”]/g, "")}
         description={
           cat.data?.description ||
-          "Shop premium dry fruits, nuts, seeds and healthy snacks from MS Punjabi Dry Fruits."
+          "Shop premium dry fruit, nuts, seeds and healthy snacks from MS Punjabi Dry fruit."
         }
         image={cat.data?.image?.url}
       />

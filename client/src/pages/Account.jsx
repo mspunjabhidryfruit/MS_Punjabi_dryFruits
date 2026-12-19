@@ -312,7 +312,7 @@ export function OrderDetail() {
             onClick={() =>
               download(
                 `/orders/${o.orderNumber}/invoice`,
-                `MS-Punjabi-Dry-Fruits-${o.orderNumber}.pdf`,
+                `MS-Punjabi-Dry-fruit-${o.orderNumber}.pdf`,
               ).catch((e) => toast.error(e.message))
             }
           >

@@ -90,7 +90,7 @@ export const invoice = ah(async (req, res) => {
   res.setHeader("Content-Type", "application/pdf");
   res.setHeader(
     "Content-Disposition",
-    `attachment; filename="MS-Punjabi-Dry-Fruits-${order.orderNumber}.pdf"`,
+    `attachment; filename="MS-Punjabi-Dry-fruit-${order.orderNumber}.pdf"`,
   );
   await buildInvoice(order, res);
 });

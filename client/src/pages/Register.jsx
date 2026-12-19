@@ -111,7 +111,7 @@ export default function Register() {
     >
       <Seo
         title="Create account"
-        description="Create your MS Punjabi Dry Fruits account."
+        description="Create your MS Punjabi Dry fruit account."
       />
 
       <div
@@ -142,7 +142,7 @@ export default function Register() {
           >
             <img
               src="/img/logo.jpg"
-              alt="MS Punjabi Dry Fruits"
+              alt="MS Punjabi Dry fruit"
               style={{
                 width: "100%",
                 height: "100%",
@@ -167,7 +167,7 @@ export default function Register() {
               marginTop: "0.25rem",
             }}
           >
-            Join MS Punjabi Dry Fruits today
+            Join MS Punjabi Dry fruit today
           </p>
         </div>
 

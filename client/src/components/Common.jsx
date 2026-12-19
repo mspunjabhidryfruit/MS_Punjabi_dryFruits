@@ -110,8 +110,8 @@ export function useConfirm() {
 export function Seo({ title, description, image, canonical }) {
   useEffect(() => {
     const full = title
-      ? `${title} | MS Punjabi Dry Fruits`
-      : "MS Punjabi Dry Fruits - Premium Dry Fruits, Nuts & Seeds";
+      ? `${title} | MS Punjabi Dry fruit`
+      : "MS Punjabi Dry fruit - Premium Dry fruit, Nuts & Seeds";
     document.title = full;
     const set = (sel, attr, val, create) => {
       if (!val) return;

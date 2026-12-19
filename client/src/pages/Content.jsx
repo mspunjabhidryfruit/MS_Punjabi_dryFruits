@@ -48,7 +48,7 @@ export function About() {
     <>
       <Seo
         title="About Us"
-        description="MS Punjabi Dry Fruits is a trusted name for premium-quality dry fruits, nuts, seeds and healthy snacks."
+        description="MS Punjabi Dry fruit is a trusted name for premium-quality dry fruit, nuts, seeds and healthy snacks."
       />
       <Crumbs items={[{ label: "About Us" }]} />
       <div className="container about">
@@ -61,24 +61,24 @@ export function About() {
           />
         </div>
         <h1 style={{ margin: "22px 0 16px" }}>
-          MS Punjabi <b>Dry Fruits</b>
+          MS Punjabi <b>Dry fruit</b>
         </h1>
         <p>
-          MS Punjabi Dry Fruits is a trusted name dedicated to bringing
-          premium-quality dry fruits, nuts, seeds, and healthy snacks to
+          MS Punjabi Dry fruit is a trusted name dedicated to bringing
+          premium-quality dry fruit, nuts, seeds, and healthy snacks to
           customers. With a strong focus on freshness, authentic taste, and
           quality, we carefully source our products to ensure every bite meets
           our standards.
         </p>
         <p>
-          From everyday favourites to premium and exotic dry fruits, our range
-          is selected for its taste, nutritional value, and freshness. We
-          believe that quality begins with careful sourcing and continues
-          through hygienic processing, proper storage, and thoughtful packaging.
+          From everyday favourites to premium and exotic dry fruit, our range is
+          selected for its taste, nutritional value, and freshness. We believe
+          that quality begins with careful sourcing and continues through
+          hygienic processing, proper storage, and thoughtful packaging.
         </p>
         <p>
-          At MS Punjabi Dry Fruits, our goal is simple to make premium dry
-          fruits easily accessible while building lasting relationships with our
+          At MS Punjabi Dry fruit, our goal is simple to make premium dry fruit
+          easily accessible while building lasting relationships with our
           customers through quality, trust, and excellent service.
         </p>
         <div className="two">
@@ -86,7 +86,7 @@ export function About() {
             <h3 className="h">Our Mission</h3>
             <p>
               Our mission is to provide fresh, nutritious, and premium-quality
-              dry fruits that add health and happiness to everyday life. We
+              dry fruit that add health and happiness to everyday life. We
               strive to deliver products that customers can enjoy and trust,
               while continuously improving our quality and service.
             </p>
@@ -167,7 +167,7 @@ export function Contact() {
     <>
       <Seo
         title="Contact Us"
-        description="Have a question or feedback? Get in touch with MS Punjabi Dry Fruits."
+        description="Have a question or feedback? Get in touch with MS Punjabi Dry fruit."
       />
       <Crumbs items={[{ label: "Contact" }]} />
       <div className="container">
@@ -304,7 +304,7 @@ export function Blog() {
     <>
       <Seo
         title={type ? "News" : "Blog"}
-        description="Recipes, gifting ideas and news from MS Punjabi Dry Fruits."
+        description="Recipes, gifting ideas and news from MS Punjabi Dry fruit."
       />
 
       <Crumbs
@@ -481,7 +481,7 @@ const POLICIES = {
   refund: [
     "Return & Refund Policy",
     [
-      "Because dry fruits are consumable, we accept returns only for damaged, defective or incorrect products reported within 7 days of delivery.",
+      "Because dry fruit are consumable, we accept returns only for damaged, defective or incorrect products reported within 7 days of delivery.",
       "Contact us with your order number and photos. Approved refunds go to the original payment method within 5-7 working days; COD refunds are made by bank transfer.",
     ],
   ],

@@ -95,11 +95,11 @@ function Header() {
           <Link
             to="/"
             className="header-logo"
-            aria-label="MS Punjabi Dry Fruits home"
+            aria-label="MS Punjabi Dry fruit home"
           >
             <img
               src={settings.logo || "/img/logo.jpg"}
-              alt="MS Punjabi Dry Fruits"
+              alt="MS Punjabi Dry fruit"
               width="76"
               height="76"
             />
@@ -302,17 +302,16 @@ function Footer() {
             <div className="footer-logo">
               <img
                 src={settings.logo}
-                alt="MS Punjabi Dry Fruits"
+                alt="MS Punjabi Dry fruit"
                 width="84"
                 height="84"
                 loading="lazy"
               />
             </div>
             <p className="about">
-              Shop premium dry fruits, exotic nuts &amp; healthy snacks at MS
-              dry fruit. Almonds, cashews, walnuts, macadamia, pecan, edamame
-              &amp; more. 100% natural, FSSAI certified. Free delivery across
-              India.
+              Shop premium dry fruit, exotic nuts &amp; healthy snacks at MS dry
+              fruit. Almonds, cashews, walnuts, macadamia, pecan, edamame &amp;
+              more. 100% natural, FSSAI certified. Free delivery across India.
             </p>
             <div className="socials">
               <a href={settings.social?.facebook || "#"} aria-label="Facebook">
