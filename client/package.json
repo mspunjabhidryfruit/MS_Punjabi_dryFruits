@@ -3,7 +3,11 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "scripts": { "dev": "vite", "build": "vite build", "preview": "vite preview" },
+  "scripts": {
+    "dev": "vite",
+    "build": "node scripts/generate-sitemap.mjs && vite build",
+    "preview": "vite preview"
+  },
   "dependencies": {
     "axios": "^1.7.9",
     "lucide-react": "^0.469.0",
@@ -12,5 +16,8 @@
     "react-hot-toast": "^2.4.1",
     "react-router-dom": "^6.28.1"
   },
-  "devDependencies": { "@vitejs/plugin-react": "^4.3.4", "vite": "^5.4.11" }
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^5.4.11"
+  }
 }
